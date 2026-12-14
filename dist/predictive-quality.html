@@ -1,67 +1,65 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Kevin Cohen's ongoing work on fiber quality, measurement integrity, and technician learning."><title>Improving Predictive Fiber Quality Metrics · Kevin Cohen</title><link rel="stylesheet" href="style.css"><style>.document-table{margin:24px 0}.document-table table{border-collapse:collapse;width:100%;table-layout:fixed}.document-table td{border:1px solid #d4d9cc;padding:16px;vertical-align:top;overflow-wrap:anywhere}.document-table p{margin:0 0 9px}.document-table p:last-child{margin-bottom:0}@media(max-width:600px){.document-table table,.document-table tbody,.document-table tr,.document-table td{display:block;width:100%}.document-table td+td{border-top:0}}</style></head><body><header><a class="brand" href="index.html">Kevin Cohen <span>Field notes &amp; work in progress</span></a><nav aria-label="Main navigation"><a href="index.html#pieces">The work</a><a href="index.html#conversation">Get in touch</a></nav></header><main><article class="article"><a class="back" href="index.html#pieces">← Back to the collection</a><div class="source-document"><h1><strong>Improving Predictive Fiber Quality Metrics</strong></h1>
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Kevin Cohen's ongoing work on fiber quality, measurement integrity, and technician learning."><title>Improving Predictive Fiber Quality Metrics · Kevin Cohen</title><link rel="stylesheet" href="style.css"></head><body><header><a class="brand" href="index.html">Kevin Cohen <span>Field notes &amp; work in progress</span></a><nav aria-label="Main navigation"><a href="index.html#pieces">The work</a><a href="index.html#conversation">Get in touch</a></nav></header><main><article class="article"><a class="back" href="index.html#pieces">← Back to the collection</a><div class="source-document"><h1><strong>Improving Predictive Fiber Quality Metrics</strong></h1>
 <p class="byline">Kevin Cohen — October 2026</p>
-<p class="subtitle"><strong>Reducing Early-Life Failures Through Enhanced Installation Indicators</strong></p>
+<p class="subtitle"><strong>Can installation measurements help us anticipate early-life failures?</strong></p>
 <h2>Executive Summary</h2>
-<p>Modern fiber deployment programs have significantly improved installation consistency, technician standardization, and measurable process compliance. Initiatives such as standardized fiber-quality-control programs and installation practices have created a stronger foundation for scalable network construction.</p>
+<p>A technician leaves with a passing test. A month later, somebody gets sent back. I want to know whether the original installation record held a clue we could have acted on.</p>
 <p>The next opportunity is advancing from <strong>verification-based quality control</strong> toward <strong>predictive quality management</strong>.</p>
-<p>A fiber path can meet activation requirements at the time of installation while still containing conditions that may increase the probability of future degradation or failure. The objective is not to redefine a successful installation, but to identify additional indicators that better predict long-term network durability.</p>
+<p>A fiber path can meet activation requirements at the time of installation while still containing conditions that may increase the probability of future degradation or failure. I want to know which details in that passing record, if any, help predict how the strand holds up.</p>
 <p><strong>“What characteristics did failing fiber paths display before failure occurred?”</strong></p>
-<p>By identifying leading indicators associated with repeat outcomes at 30 days, 6 months, and 2 years, unnecessary truck rolls, and customer-impacting failures, the organization may be able to reduce lifecycle cost, improve technician productivity, increase network reliability, and improve customer experience.</p>
+<p>This is a study proposal. Fewer repeat visits and more durable installations are the outcomes I would like to test.</p>
 <h2>1. Current State Analysis</h2>
-<p>Current fiber installation programs have created measurable improvement by increasing: process consistency, technician standardization, installation documentation, quality expectations, and repeatable work practices. These improvements are critical because a system cannot be optimized until it produces consistent data.</p>
-<p><strong>Systems produce the outcomes they are designed and measured to produce. Improving measurements improves outcomes.</strong></p>
+<p>Standardized work gives us a place to start. Before comparing installs, we need to know whether crews recorded the same things in the same way.</p>
+<p><strong>Systems produce the outcomes they are designed and measured to produce. A better measurement earns its place if it helps someone make a better decision.</strong></p>
 <p>Current processes effectively answer: “Was the installation completed correctly according to today’s standards?” The next evolution is answering: “Which completed installations have the highest probability of remaining trouble-free over time?” These questions support each other.</p>
-<h2>2. Measurement Opportunity: Passing Strand vs Good Strand</h2>
+<h2>2. What does a passing strand tell us?</h2>
 <p>Current acceptance criteria confirm that a fiber path meets defined operational requirements at a specific point in time. But network reliability also depends on optical margin, construction quality, connector integrity, environmental durability, and future degradation risk. A useful distinction:</p>
-<div class="document-table"><table><tbody>
-<tr>
-<td><p>A fiber path meeting minimum requirements necessary for activation.</p></td>
-<td><p>A fiber path demonstrating characteristics associated with long-term stability and low failure probability.</p></td>
-</tr>
-</tbody></table></div>
-<p><strong>Potential predictive indicators:</strong></p>
-<div class="document-table"><table><tbody>
-<tr>
-<td><p>OTDR event patterns</p><p>Loss accumulation</p><p>Event quantity</p><p>Event location</p><p>Connector/splice signatures</p><p>Reflectance characteristics</p><p>Marginal events below failure threshold</p></td>
-<td><p>Dirty connector patterns</p><p>Abnormal reflectance</p><p>Cleaning-related improvement changes</p></td>
-<td><p>Bend radius concerns</p><p>Drop routing decisions</p><p>Mechanical stress points</p><p>Connector protection</p><p>Environmental exposure risks</p></td>
-</tr>
-</tbody></table></div>
+<table class="document-table">
+<caption>Two questions about the same strand</caption>
+<thead><tr><th scope="col">Question</th><th scope="col">What the evidence can tell us</th></tr></thead>
+<tbody>
+<tr><th scope="row">Does it pass today?</th><td>The measured path met the specified activation criteria under the recorded test conditions.</td></tr>
+<tr><th scope="row">Will it remain stable?</th><td>We need follow-up from comparable installations to learn which characteristics help predict later trouble.</td></tr>
+</tbody></table>
+
+<table class="document-table">
+<caption>Candidate installation indicators</caption>
+<thead><tr><th scope="col">Evidence</th><th scope="col">What to record</th></tr></thead>
+<tbody>
+<tr><th scope="row">OTDR trace</th><td>Event location, count, signed event loss, reflectance, acquisition settings and usable reach.</td></tr>
+<tr><th scope="row">Connector inspection</th><td>End-face condition and the change after cleaning and retesting under comparable conditions. A reflection alone cannot identify dirt.</td></tr>
+<tr><th scope="row">Construction observations</th><td>Routing, visible stress, connector protection and environmental exposure observed at installation.</td></tr>
+</tbody></table>
 <p>The goal is developing a fiber health profile rather than a simple pass/fail determination.</p>
-<h2>3. Data Analysis Hypothesis</h2>
-<p>Initial hypothesis: certain measurable installation characteristics may correlate with increased probability of early-life service failures. Analysis should compare successful long-term installations vs. repeat failures tracked at 30 days, 6 months, and 2 years.</p>
-<p>Research questions: Did repeat jobs show identifiable warning signs during original installation? Were there common OTDR characteristics? Were certain marginal conditions more likely to become failures? Are current pass/fail thresholds sufficient predictors of lifecycle performance?</p>
-<div class="document-table"><table><tbody>
-<tr>
-<td><p><strong>EXISTING</strong></p><p>Repeat rate</p><p>Dispatch history</p><p>Trouble type</p><p>Completion data</p><p>Technician time</p><p>Quality inspection results</p></td>
-<td><p><strong>ADDITOINAL</strong></p><p>OTDR trace characteristics</p><p>Total loss budget</p><p>Event count</p><p>Reflectance values</p><p>Construction observations</p><p>Environmental exposure factors</p></td>
-</tr>
-</tbody></table></div>
-<p><strong>Correlation does not prove causation. </strong>Initial findings should be treated as predictive signals requiring controlled validation.</p>
-<h2>4. Financial Impact Model</h2>
-<p>A repeat dispatch represents more than a repair event.</p>
-<p><strong>Direct cost:</strong> technician labor, vehicle expense, materials, testing and replacement equipment.</p>
-<p><strong>Capacity cost:</strong> every avoidable repeat consumes technician availability that could otherwise support new installs, revenue-generating work, and maintenance priorities.</p>
-<p><strong>Customer impact:</strong> repeated issues can influence customer confidence, satisfaction scores, service perception, and retention risk.</p>
-<p><strong>Annual Value = (Number of preventable repeats avoided) × (True loaded cost per repeat)</strong></p>
-<p>Additional value: recovered productive hours, reduced escalation workload, improved customer retention, improved network reputation.</p>
-<h2>5. Pilot Validation Proposal</h2>
-<p>This proposal does not replace existing processes. It adds a validation layer designed to identify whether predictive indicators improve outcomes.</p>
-<h3>Pilot Structure</h3>
-<p><strong>Duration:</strong> 90 days enrollment  |  <strong>Scope:</strong> limited technician groups across diverse operational areas</p>
-<p><strong>Method:</strong> Group A: existing standard process. Group B: existing process + enhanced predictive fiber quality indicators.</p>
-<p><strong>Measurement — compare:</strong> 30/60/90day repeat rate; 6-month repeat rate; 2-year repeat rate (from historical records); dispatch reduction; TTC (time to complete) improvement; customer trouble reduction.</p>
-<p><strong>Note: </strong>longer-term outcomes (6-month, 2-year) are drawn from correlated historical installation records, not from prospective follow-up within the pilot window.</p>
-<p><strong>Success criteria: </strong>determine whether additional indicators provide statistically meaningful improvement.</p>
+<h2>3. Look back for a predictive signal</h2>
+<p>Start with all eligible installations that passed at activation, including those with no later dispatch. Use one index activation per installed path. The primary outcome is the first repeat visit within 90 days for a confirmed physical fault on that path. Count each affected installation once. Track all-cause repeats separately and label unknown causes explicitly.</p>
+<p>Measure elapsed time from activation. Examine 30-day, 6-month and 2-year historical outcomes only where records support those horizons. Losing sight of a path is different from seeing it stay trouble-free. Report the number still observable at each horizon and censor at last known follow-up in a time-to-event analysis.</p>
+<table class="document-table">
+<caption>Records needed for a retrospective study</caption>
+<thead><tr><th scope="col">Source</th><th scope="col">Role in the analysis</th></tr></thead>
+<tbody>
+<tr><th scope="row">Installation record</th><td>Record activation date, plant type, baseline acceptance, trace conditions and features available at activation.</td></tr>
+<tr><th scope="row">Follow-up record</th><td>Link later dispatch dates and repair findings to the same installed path. Keep these fields out of the prediction inputs.</td></tr>
+</tbody></table>
+<p>Compare the existing acceptance record alone with the same record plus the proposed indicators. Use earlier installations to choose features and thresholds, then freeze those choices and test on later installations. Keep related paths or shared plant together where splitting them would leak information. Check case mix, equipment changes, missing traces and consistency of fault coding.</p>
+<p>Report event counts, calibration, discrimination and false alerts at a threshold a crew could actually use. Estimate uncertainty with intervals that account for shared crews or plant. A signal that survives those checks earns a pilot. It still leaves open whether acting on it helps.</p>
+<h2>4. What would fewer repeats be worth?</h2>
+<p>Start with dispatches per eligible installation. Multiply the difference between comparison and intervention groups by annual eligible volume and the avoidable cost of a dispatch. Subtract the added cost of training, testing, investigation and rework, including false alarms.</p>
+<p>Model a range for uptake, effect size and unit cost, including a scenario with no improvement. Recovered technician hours may create scheduling capacity even when payroll stays the same. Count each benefit once. Retention and revenue need separate evidence. There are no observed savings in this proposal.</p>
+<h2>5. Test the intervention prospectively</h2>
+<p>Enroll new installations for 90 days. Comparison crews follow the usual acceptance process. Intervention crews also review a prespecified flag, verify the suspected condition, and document any corrective action and retest. The flag alone authorizes no repair.</p>
+<p>Randomize by crew where feasible to limit spillover. If allocation must be observational, use comparable concurrent crews and document baseline differences and residual confounding. Before enrollment, agree on the smallest worthwhile absolute reduction, estimate sample size using the baseline rate and crew clustering, and freeze the outcome and analysis plan.</p>
+<p>Follow every enrolled installation for its own 90 days. The last installation reaches its endpoint about 180 days after enrollment starts. Compare groups as assigned using the absolute difference in confirmed 90-day repeat risk and a cluster-aware confidence interval. Report missing follow-up and secondary 30- and 60-day risks. Record added minutes, rework and repeat dispatch counts for the cost model.</p>
+<p>Six-month and two-year intervention effects require that much prospective follow-up. Historical records can test a prediction at those horizons. They cannot show what the new workflow did.</p>
 <h2>6. Training and Implementation Strategy</h2>
 <p>Technician behavior follows system design. The question should not be “Why are technicians not doing something differently?” The better question: “Are technicians being measured, trained, and reinforced toward the desired long-term outcome?”</p>
-<div class="document-table"><table><tbody>
-<tr>
-<td><p>“Make the fiber pass.”</p></td>
-<td><p>“Understand what creates durable fiber performance.”</p></td>
-</tr>
-</tbody></table></div>
+<table class="document-table">
+<caption>What a technician is asked to learn</caption>
+<thead><tr><th scope="col">Question</th><th scope="col">Evidence to bring back</th></tr></thead>
+<tbody>
+<tr><th scope="row">Does the fiber pass?</th><td>Record the acceptance result and the conditions under which it was measured.</td></tr>
+<tr><th scope="row">What creates durable performance?</th><td>Compare that installation record with later service history and bring confirmed cases back into training.</td></tr>
+</tbody></table>
 <p>Enhancements: better interpretation of fiber characteristics, failure pattern feedback loops, real-world examples from repeat analysis, quality decision-making training, continuous improvement reporting.</p>
 <h2>Conclusion</h2>
-<p>The future of fiber quality improvement is moving beyond reactive failure management toward predictive reliability engineering. Existing programs created standardization; standardization created measurable consistency; measurable consistency creates the opportunity for optimization. The next step is using installation data not only to confirm today’s success, but to predict tomorrow’s reliability. The objective: build a fiber network that does not simply activate successfully — build a fiber network designed to remain reliable for years.</p></div><section class="invite"><h2>What am I missing?</h2><p>If this connects with something you’ve seen—or raises a question—I’d like to hear it.</p><a href="https://github.com/kevinfcohen/applied-curiosity/issues">Share a thought on GitHub ↗</a></section></article></main><footer><span>Kevin Cohen · Fiber quality &amp; systems thinking</span><span>Working collection · October 2026</span></footer></body></html>
+<p>Installation is an event. Performance is a lifecycle. I’d start by asking whether the original trace tells us anything useful about that lifecycle, then find out whether a technician can use the answer to leave a better strand behind.</p></div><section class="invite"><h2>What am I missing?</h2><p>If this connects with something you’ve seen—or raises a question—I’d like to hear it.</p><a href="https://github.com/kevinfcohen/applied-curiosity/issues">Share a thought on GitHub ↗</a></section></article></main><footer><span>Kevin Cohen · Fiber quality &amp; systems thinking</span><span>Working collection · October 2026</span></footer></body></html>
